@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EU AMO A YASMIN ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    overflow:hidden;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:
+    radial-gradient(circle at center,
+    #5b21b6 0%,
+    #3b0764 30%,
+    #3d2614 60%,
+    #000000 100%);
+    animation:fundo 8s infinite alternate ease-in-out;
+    font-family:'Great Vibes',cursive;
+}
+
+@keyframes fundo{
+    0%{
+        background:
+        radial-gradient(circle at center,#6d28d9,#4c1d95,#4b2e1d,#000);
+    }
+    100%{
+        background:
+        radial-gradient(circle at center,#4c1d95,#000,#5c4033,#2e1065);
+    }
+}
+
+h1{
+    color:#8B5A2B;
+    font-size:8vw;
+    text-shadow:
+    0 0 15px rgba(255,255,255,.2),
+    0 0 35px #000;
+    z-index:10;
+    user-select:none;
+}
+
+.heart{
+    position:absolute;
+    bottom:-50px;
+    animation:subir linear infinite;
+    opacity:.8;
+}
+
+@keyframes subir{
+    from{
+        transform:translateY(0) scale(1);
+        opacity:1;
+    }
+    to{
+        transform:translateY(-120vh) scale(1.8) rotate(360deg);
+        opacity:0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>EU AMO A YASMIN</h1>
+
+<script>
+function criarCoracao(){
+
+    const heart=document.createElement("div");
+
+    heart.className="heart";
+
+    heart.innerHTML=Math.random()>0.5?"💜":"🖤";
+
+    heart.style.left=Math.random()*100+"vw";
+
+    heart.style.fontSize=(15+Math.random()*35)+"px";
+
+    heart.style.animationDuration=(5+Math.random()*6)+"s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },11000);
+}
+
+setInterval(criarCoracao,180);
+</script>
+
+</body>
+</html>
